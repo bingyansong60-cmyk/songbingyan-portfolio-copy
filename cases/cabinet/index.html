@@ -376,7 +376,7 @@ all('[data-state]').forEach(btn => btn.addEventListener('click', () => {
   const key = btn.dataset.state;
   all('[data-state]').forEach(b => b.setAttribute('aria-pressed',String(b===btn)));
   const img = one('#state-image');
-  img.src = 'https://bingyansong60-cmyk.github.io/songbingyan-portfolio/cases/cabinet/assets/state-' + key + '.webp';
+  img.src = 'https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/cases/cabinet/assets/state-' + key + '.webp';
   img.alt = states[key][0] + '状态的原稿局部';
   one('#state-note').textContent = states[key][1];
 }));

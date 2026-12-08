@@ -1,5 +1,5 @@
 const $=id=>document.getElementById(id);
-const base='https://bingyansong60-cmyk.github.io/songbingyan-portfolio/#';
+const base='https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/#';
 document.querySelectorAll('[data-route]').forEach(a=>a.href=base+a.dataset.route);
 function button(parent,label,fn,selected){const b=document.createElement('button');b.textContent=label;b.onclick=fn;if(selected!==undefined)b.setAttribute('aria-pressed',selected);parent.append(b);return b}
 function clear(id){$(id).replaceChildren();return $(id)}

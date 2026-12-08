@@ -3,39 +3,39 @@ window.portfolioDemoFiles = {
     "name": "小橙游艺",
     "screen": "arcade/screen.html",
     "entry": "arcade/",
-    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio/demos/arcade/"
+    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/demos/arcade/"
   },
   "auto": {
     "name": "车商城",
     "screen": "hengshenghuo/channels/car.html",
     "entry": "auto/",
-    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio/demos/auto/"
+    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/demos/auto/"
   },
   "installment": {
     "name": "分期商城",
     "screen": "hengshenghuo/channels/installment.html",
     "entry": "installment/",
-    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio/demos/installment/"
+    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/demos/installment/"
   },
   "drama": {
     "name": "短剧",
     "screen": "mini-loading.html",
     "entry": "drama/",
-    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio/demos/drama/"
+    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/demos/drama/"
   },
   "book": {
     "name": "小说",
     "screen": "mini-loading.html",
     "entry": "book/",
-    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio/demos/book/"
+    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/demos/book/"
   },
   "charging": {
     "name": "劲来电",
-    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio/demos/charging/"
+    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/demos/charging/"
   },
   "grabot": {
     "name": "Grabot",
-    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio/demos/grabot/"
+    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/demos/grabot/"
   },
   "ai3": {
     "name": "恒智易 AI",
@@ -56,11 +56,11 @@ window.portfolioDemoFiles = {
     "name": "恒智影 AI",
     "screen": "studio.screen.html",
     "entry": "studio.html",
-    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio/demos/Hengzhiying/"
+    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/demos/Hengzhiying/"
   },
   "ezvend": {
     "name": "EZvend App",
-    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio/demos/ezvend/",
+    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/demos/ezvend/",
     "stores": {
       "apple": {
         "name": "App Store",
@@ -74,7 +74,7 @@ window.portfolioDemoFiles = {
   },
   "life": {
     "name": "恒生活 App",
-    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio/demos/hengshenghuo/",
+    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/demos/hengshenghuo/",
     "stores": {
       "apple": {
         "name": "App Store",
@@ -91,7 +91,7 @@ window.portfolioDemoFiles = {
     "screen": "AI-Work-Interactive.html",
     "entry": "work.html",
     "web": true,
-    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio/demos/work/"
+    "url": "https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/demos/work/"
   }
 };
 window.portfolioAppStores = {
